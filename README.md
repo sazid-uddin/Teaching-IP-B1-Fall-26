@@ -25,6 +25,7 @@
 9. [Class 9 - 26 Oct](Midterm/Class9/README.md)
 10. [Class 10 - 28 Oct](Midterm/Class10/README.md)
 11. [Class 11 - 2 Nov](Midterm/Class11/README.md)
+12. Class 12 - 4 Nov (Online - Missed, Makeup pending)
 
 ## Class Registry - Final Term
 

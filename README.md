@@ -34,6 +34,7 @@
 3. [Class 3 - 25 Nov](FinalTerm/Class3/README.md)
 4. [Class 4 - 30 Nov](FinalTerm/Class4/README.md)
 5. [Class 5 - 2 Dec](FinalTerm/Class5/README.md)
+6. [Class 6 - 7 Dec](FinalTerm/Class6/README.md)
 
 ## Semester: Fall 2026-27 - Course: Introduction to Programming
 

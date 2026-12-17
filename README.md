@@ -25,7 +25,7 @@
 9. [Class 9 - 26 Oct](Midterm/Class9/README.md)
 10. [Class 10 - 28 Oct](Midterm/Class10/README.md)
 11. [Class 11 - 2 Nov](Midterm/Class11/README.md)
-12. Class 12 - 4 Nov (Online - Missed, Makeup pending)
+12. Class 12 - 4 Nov (Online - Missed, Makeup taken on Dec 17)
 
 ## Class Registry - Final Term
 
@@ -36,6 +36,7 @@
 5. [Class 5 - 2 Dec](FinalTerm/Class5/README.md)
 6. [Class 6 - 7 Dec](FinalTerm/Class6/README.md)
 7. [Class 7 - 14 Dec](FinalTerm/Class7/README.md)
+8. [Online Makeup - 16 Dec](FinalTerm/Online_Makeup/README.md)
 
 ## Semester: Fall 2026-27 - Course: Introduction to Programming
 

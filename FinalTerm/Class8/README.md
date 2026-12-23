@@ -1,13 +1,13 @@
-### Final Term - Class 9 (21 Dec) 
+### Final Term - Class 8 (21 Dec) 
 
 #### Topics Covered:
 
-##### From previous class:
-- Defining a class and creating objects
-- Private data members and public methods
-- Default and parameterized constructors
-- Getter and setter methods
-- Demonstrating class methods with `StudentRecord` objects
+> ##### From previous class:
+> - Defining a class and creating objects
+> - Private data members and public methods
+> - Default and parameterized constructors
+> - Getter and setter methods
+> - Demonstrating class methods with `StudentRecord` objects
 
 ##### New topics covered:
 - Constructors and when which constructor is called
